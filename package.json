@@ -1,0 +1,20 @@
+{
+  "name": "lead-desk-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio demo: Cloudflare D1 lead intake, authenticated REST webhooks and MCP tools.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "dev": "wrangler dev",
+    "migrate:local": "wrangler d1 migrations apply lead-desk-demo --local",
+    "build": "wrangler deploy --dry-run --outdir dist"
+  },
+  "dependencies": {
+    "agents": "0.37.1",
+    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/client": "2.4.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": { "wrangler": "4.176.2" }
+}

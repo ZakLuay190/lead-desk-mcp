@@ -1,0 +1,7 @@
+{
+  "eventId": "demo-website-001",
+  "name": "Sample Customer",
+  "email": "customer@example.com",
+  "area": "Business Bay",
+  "intent": "rent"
+}
